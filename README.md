@@ -1,6 +1,6 @@
 # ML from scratch
 
-Thuật toán học máy viết từ công thức, chỉ dùng NumPy. Mỗi thư mục một thuật toán: code, kết quả và các lỗi gặp phải.
+Code chay các thuật toán ML bằng NumPy, không dùng sklearn. Mỗi thư mục một thuật toán: code, kết quả và các bug gặp phải.
 
 *Machine learning algorithms written from the math, NumPy only.*
 
