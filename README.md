@@ -1,6 +1,6 @@
 # ML from scratch
 
-Mình tự học học máy và tự cài lại từng thuật toán từ công thức, chỉ dùng NumPy. Mỗi thư mục là một thuật toán, có code, kết quả và những lỗi mình gặp trên đường đi.
+Mình tự học học máy và viết code từng thuật toán từ công thức, chỉ dùng NumPy. Mỗi thư mục là một thuật toán, có code, kết quả và những lỗi mình gặp trên đường đi.
 
 *Learning machine learning by re-implementing each algorithm from its math, NumPy only.*
 
