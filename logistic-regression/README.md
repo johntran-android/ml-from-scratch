@@ -61,7 +61,7 @@ Gần nghiệm, mỗi vòng số chữ số 0 gần như **gấp đôi**: (1.7 �
 ## Ghi chú và video
 
 - Ghi chú lý thuyết (tiếng Việt): [CS229 PS1](https://github.com/johntran-android/StudyBoard-Publish/blob/main/cs229_stanford/ps1.md) · [Classification và logistic regression](https://github.com/johntran-android/StudyBoard-Publish/blob/main/cs229_stanford/2_classification_and_logistic_regression.md)
-- Video: cả buổi tự viết `fit`, gặp lỗi và sửa (sắp đăng)
+- Video: [cả buổi tự viết `fit`, gặp lỗi và sửa (1 giờ 44 phút)](https://youtu.be/-nOr_lIJoUQ)
 
 ## Chạy
 
