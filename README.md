@@ -13,4 +13,4 @@ Code chay các thuật toán ML bằng NumPy, không dùng sklearn. Mỗi thư m
 
 Code giữ nguyên chú thích tiếng Việt và công thức mình ghi lúc làm, đây là dấu vết của người đang học, không phải bản trau chuốt.
 
-Ghi chú lý thuyết đi kèm nằm ở [StudyBoard-Publish](https://github.com/johntran-android/StudyBoard-Publish), học và ghi bằng [StudyBoard](https://studyboard.app/landing.html).
+Ghi chú lý thuyết đi kèm nằm ở [StudyBoard-Publish](https://github.com/johntran-android/Learning-AI-From-Math), học và ghi bằng [StudyBoard](https://studyboard.app/landing.html).

@@ -60,7 +60,7 @@ Gần nghiệm, mỗi vòng số chữ số 0 gần như **gấp đôi**: (1.7 �
 
 ## Ghi chú và video
 
-- Ghi chú lý thuyết (tiếng Việt): [CS229 PS1](https://github.com/johntran-android/StudyBoard-Publish/blob/main/cs229_stanford/ps1.md) · [Classification và logistic regression](https://github.com/johntran-android/StudyBoard-Publish/blob/main/cs229_stanford/2_classification_and_logistic_regression.md)
+- Ghi chú lý thuyết (tiếng Việt): [CS229 PS1](https://github.com/johntran-android/Learning-AI-From-Math/blob/main/cs229_stanford/ps1.md) · [Classification và logistic regression](https://github.com/johntran-android/Learning-AI-From-Math/blob/main/cs229_stanford/2_classification_and_logistic_regression.md)
 - Video: [Newton's method cho logistic regression: từ công thức đến code NumPy (CS229)](https://youtu.be/TxZgQQbUmhA)
 
 ## Chạy
