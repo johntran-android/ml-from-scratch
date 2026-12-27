@@ -58,6 +58,11 @@ Gần nghiệm, mỗi vòng số chữ số 0 gần như **gấp đôi**: (1.7 �
 - **Lỗi kích thước (3,) với (800,):** vector số 1 trong loss phải dài n (số mẫu), không phải d (số đặc trưng).
 - Hessian tính bằng vòng lặp qua từng mẫu, viết đúng theo dấu Σ cho dễ hiểu. Dạng ma trận nhanh hơn là $H = \frac{1}{n} X^\top \mathrm{diag}\big(\sigma(1-\sigma)\big) X$.
 
+## Ghi chú và video
+
+- Ghi chú lý thuyết (tiếng Việt): [CS229 PS1](https://github.com/johntran-android/StudyBoard-Publish/blob/main/cs229_stanford/ps1.md) · [Classification và logistic regression](https://github.com/johntran-android/StudyBoard-Publish/blob/main/cs229_stanford/2_classification_and_logistic_regression.md)
+- Video: cả buổi tự viết `fit`, gặp lỗi và sửa (sắp đăng)
+
 ## Chạy
 
 ```bash

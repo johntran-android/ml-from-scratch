@@ -12,3 +12,5 @@ Mình tự học học máy và tự cài lại từng thuật toán từ công 
 | Mạng nơ-ron (neural net) | backpropagation | ⏳ |
 
 Code giữ nguyên chú thích tiếng Việt và công thức mình ghi lúc làm, đây là dấu vết của người đang học, không phải bản trau chuốt.
+
+Ghi chú lý thuyết đi kèm nằm ở [StudyBoard-Publish](https://github.com/johntran-android/StudyBoard-Publish), học và ghi bằng [StudyBoard](https://studyboard.app/landing.html).
