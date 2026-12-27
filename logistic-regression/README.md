@@ -56,7 +56,7 @@ Gần nghiệm, mỗi vòng số chữ số 0 gần như **gấp đôi**: (1.7 �
 
 - **NaN trong loss:** khi θ tốt lên, máy làm tròn σ(z) thành đúng 1.0, nên log(1 − 1) = log(0) = −∞, nhân với 0 ra NaN. Kẹp xác suất bằng `np.clip(p, 1e-15, 1 - 1e-15)`, thư viện thật cũng làm vậy.
 - **Lỗi kích thước (3,) với (800,):** vector số 1 trong loss phải dài n (số mẫu), không phải d (số đặc trưng).
-- Hessian tính bằng vòng lặp qua từng mẫu, viết đúng theo dấu Σ cho dễ hiểu. Dạng ma trận nhanh hơn là $H = \frac{1}{n} X^\top \operatorname{diag}\big(\sigma(1-\sigma)\big) X$.
+- Hessian tính bằng vòng lặp qua từng mẫu, viết đúng theo dấu Σ cho dễ hiểu. Dạng ma trận nhanh hơn là $H = \frac{1}{n} X^\top \mathrm{diag}\big(\sigma(1-\sigma)\big) X$.
 
 ## Chạy
 
