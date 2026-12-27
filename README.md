@@ -2,7 +2,7 @@
 
 Thuật toán học máy viết từ công thức, chỉ dùng NumPy. Mỗi thư mục một thuật toán: code, kết quả và các lỗi gặp phải.
 
-*Learning machine learning by re-implementing each algorithm from its math, NumPy only.*
+*Machine learning algorithms written from the math, NumPy only.*
 
 | Thuật toán | Huấn luyện bằng | Trạng thái |
 |---|---|---|
